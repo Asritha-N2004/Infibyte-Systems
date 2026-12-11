@@ -1,0 +1,370 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Software &amp; Application Development — Infibyte Systems Private Limited</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a67705db77284312===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-royal': '#354A6E',
+        'brand-royal-deep': '#263754',
+        'brand-royal-tint': '#EEF2F7',
+        'brand-light-blue': '#EEF2F7',
+        'brand-dark-blue': '#1E293B',
+        'brand-navy': '#1E293B',
+        'brand-navy-mid': '#334155',
+        'brand-navy-tint': '#EEF2F7',
+        'success': '#263754',
+        'on-success': '#FFFFFF',
+        'success-container': '#EEF2F7',
+        'on-success-container': '#1E293B',
+        'light-primary': '#354A6E',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#354A6E',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#263754',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EEF2F7',
+        'light-on-secondary-container': '#1E293B',
+        'light-tertiary': '#334155',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#EEF2F7',
+        'light-on-tertiary-container': '#1E293B',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#1E293B',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EEF2F7',
+        'light-surface-container': '#E2E8F0',
+        'light-surface-container-high': '#CBD5E1',
+        'light-surface-container-highest': '#B8C4D4',
+        'light-on-surface': '#1E293B',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#334155',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'light-inverse-surface': '#1E293B',
+        'light-inverse-on-surface': '#EEF2F7',
+        'light-inverse-primary': '#94A3B8',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#B7C4FF',
+        'dark-on-primary': '#002682',
+        'dark-primary-container': '#1D4ED8',
+        'dark-on-primary-container': '#CAD3FF',
+        'dark-secondary': '#D2BBFF',
+        'dark-on-secondary': '#3F008E',
+        'dark-secondary-container': '#6001D1',
+        'dark-on-secondary-container': '#C9AEFF',
+        'dark-tertiary': '#6BD8CB',
+        'dark-on-tertiary': '#003732',
+        'dark-tertiary-container': '#00685F',
+        'dark-on-tertiary-container': '#7BE7D9',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#11131B',
+        'dark-on-background': '#E2E1ED',
+        'dark-surface': '#11131B',
+        'dark-surface-dim': '#11131B',
+        'dark-surface-bright': '#373942',
+        'dark-surface-container-lowest': '#0C0E16',
+        'dark-surface-container-low': '#1A1B23',
+        'dark-surface-container': '#1E1F27',
+        'dark-surface-container-high': '#282932',
+        'dark-surface-container-highest': '#33343D',
+        'dark-on-surface': '#E2E1ED',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C4C5D7',
+        'dark-outline': '#8E90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#E2E1ED',
+        'dark-inverse-on-surface': '#2E3039',
+        'dark-inverse-primary': '#2151DA',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section': '72px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }    a:focus-visible, button:focus-visible { outline: 2px solid #354A6E; outline-offset: 2px; }
+  </style>
+</head>
+<body class="bg-light-surface-container-lowest text-brand-dark-blue font-body antialiased min-h-screen flex flex-col">
+
+  <!-- GLOBAL NAVIGATION -->
+  <header class="sticky top-0 z-50 bg-light-surface-container-lowest/95 border-b border-brand-royal/20 shadow-sm">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg h-20 flex items-center justify-between gap-gutter-md">
+      <a href="../01-home/Home.html" class="flex items-center gap-gutter-sm shrink-0">
+        <div class="w-10 h-10 rounded-md bg-gradient-to-br from-brand-royal to-brand-royal-deep flex items-center justify-center shadow-sm">
+          <svg class="w-6 h-6 text-light-on-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3L4 7.5v9L12 21l8-4.5v-9L12 3z"></path></svg>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-lg text-brand-dark-blue leading-none">Infibyte</span>
+          <span class="font-label text-label-sm text-brand-royal tracking-wide">SYSTEMS PVT LTD</span>
+        </div>
+      </a>
+      <nav class="hidden lg:flex items-center gap-gutter-md" aria-label="Primary Navigation">
+        <a href="../01-home/Home.html" class="px-3 py-2 rounded-md font-label text-label-lg text-brand-dark-blue hover:text-brand-royal hover:bg-brand-light-blue">Home</a>
+        <a href="../02-about/AboutUs.html" class="px-3 py-2 rounded-md font-label text-label-lg text-brand-dark-blue hover:text-brand-royal hover:bg-brand-light-blue">About</a>
+        <div class="relative group">
+          <a href="../03-services/OurServices.html" class="inline-flex items-center gap-1 px-3 py-2 rounded-md font-label text-label-lg text-brand-royal-deep bg-brand-light-blue">
+            <span>Services</span><span class="material-symbols-outlined text-title-md" aria-hidden="true">expand_more</span>
+          </a>
+          <div class="hidden group-hover:block absolute left-0 top-full pt-2 w-72 z-50">
+            <div class="bg-light-surface-container-lowest rounded-lg shadow-xl border border-brand-royal/20 p-2 flex flex-col gap-1">
+              <a href="../03-services/OurServices.html" class="px-3 py-2 rounded-md font-label text-label-lg text-brand-royal hover:bg-brand-light-blue">All Services Overview</a>
+              <a href="../04-web-development/WebDevelopment.html" class="px-3 py-2 rounded-md font-body text-body-sm text-brand-dark-blue hover:bg-brand-light-blue">Web Development</a>
+              <a href="../05-software-development/SoftwareDevelopment.html" class="px-3 py-2 rounded-md font-body text-body-sm text-brand-royal-deep bg-brand-light-blue">Software &amp; App Development</a>
+              <a href="../06-ai-ml-data-science/AiMlDataScience.html" class="px-3 py-2 rounded-md font-body text-body-sm text-brand-dark-blue hover:bg-brand-light-blue">AI, ML &amp; Data Science</a>
+              <a href="../07-cloud-it-solutions/CloudItSolutions.html" class="px-3 py-2 rounded-md font-body text-body-sm text-brand-dark-blue hover:bg-brand-light-blue">Cloud &amp; IT Solutions</a>
+              <a href="../10-development-process/DevelopmentProcess.html" class="px-3 py-2 rounded-md font-body text-body-sm text-brand-dark-blue hover:bg-brand-light-blue">Our Development Process</a>
+            </div>
+          </div>
+        </div>
+        <a href="../08-technologies/Technologies.html" class="px-3 py-2 rounded-md font-label text-label-lg text-brand-dark-blue hover:text-brand-royal hover:bg-brand-light-blue">Technologies</a>
+        <a href="../09-projects/ProjectsPortfolio.html" class="px-3 py-2 rounded-md font-label text-label-lg text-brand-dark-blue hover:text-brand-royal hover:bg-brand-light-blue">Projects</a>
+        <a href="../11-careers/Careers.html" class="px-3 py-2 rounded-md font-label text-label-lg text-brand-dark-blue hover:text-brand-royal hover:bg-brand-light-blue">Careers</a>
+      </nav>
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../13-contact/ContactUs.html" class="hidden sm:inline-flex items-center justify-center px-gutter-lg py-2.5 rounded-full bg-brand-royal text-light-on-primary shadow-sm hover:bg-brand-royal-deep transition-colors">
+          <span class="font-label text-label-lg">Contact Us</span>
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-md bg-brand-light-blue text-brand-dark-blue hover:bg-brand-royal hover:text-light-on-primary transition-colors">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden lg:hidden bg-light-surface-container-lowest border-t border-brand-royal/20 px-gutter-md py-gutter-md">
+      <nav class="flex flex-col gap-1" aria-label="Mobile Navigation">
+        <a href="../01-home/Home.html" class="px-3 py-2 rounded-md font-label text-label-lg text-brand-dark-blue">Home</a>
+        <a href="../02-about/AboutUs.html" class="px-3 py-2 rounded-md font-label text-label-lg text-brand-dark-blue">About</a>
+        <a href="../03-services/OurServices.html" class="px-3 py-2 rounded-md font-label text-label-lg text-brand-dark-blue">Services</a>
+        <a href="../04-web-development/WebDevelopment.html" class="pl-6 pr-3 py-1.5 rounded-md font-body text-body-sm text-light-on-surface-variant">Web Development</a>
+        <a href="../05-software-development/SoftwareDevelopment.html" class="pl-6 pr-3 py-1.5 rounded-md font-body text-body-sm text-brand-royal-deep bg-brand-light-blue">Software &amp; App Development</a>
+        <a href="../06-ai-ml-data-science/AiMlDataScience.html" class="pl-6 pr-3 py-1.5 rounded-md font-body text-body-sm text-light-on-surface-variant">AI, ML &amp; Data Science</a>
+        <a href="../07-cloud-it-solutions/CloudItSolutions.html" class="pl-6 pr-3 py-1.5 rounded-md font-body text-body-sm text-light-on-surface-variant">Cloud &amp; IT Solutions</a>
+        <a href="../08-technologies/Technologies.html" class="px-3 py-2 rounded-md font-label text-label-lg text-brand-dark-blue">Technologies</a>
+        <a href="../09-projects/ProjectsPortfolio.html" class="px-3 py-2 rounded-md font-label text-label-lg text-brand-dark-blue">Projects</a>
+        <a href="../10-development-process/DevelopmentProcess.html" class="px-3 py-2 rounded-md font-label text-label-lg text-brand-dark-blue">Development Process</a>
+        <a href="../11-careers/Careers.html" class="px-3 py-2 rounded-md font-label text-label-lg text-brand-dark-blue">Careers</a>
+        <a href="../13-contact/ContactUs.html" class="px-3 py-2 rounded-md font-label text-label-lg text-brand-dark-blue">Contact</a>
+        <a href="../14-faq/FaqSupport.html" class="px-3 py-2 rounded-md font-label text-label-lg text-brand-dark-blue">FAQ &amp; Support</a>
+        <a href="../15-company-profile/CompanyProfile.html" class="px-3 py-2 rounded-md font-label text-label-lg text-brand-dark-blue">Company Profile</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- HERO -->
+    <section class="bg-gradient-to-br from-brand-dark-blue via-brand-royal to-brand-royal-deep text-light-on-primary py-section-sm md:py-section">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg flex flex-col gap-gutter-md max-w-4xl">
+        <nav aria-label="Breadcrumb" class="flex items-center gap-1.5 font-label text-label-md text-brand-light-blue/90">
+            <a href="../03-services/OurServices.html" class="hover:text-light-on-primary hover:underline">Services</a>
+            <span aria-hidden="true">/</span>
+            <span class="text-light-on-primary">Software &amp; App Development</span>
+          </nav>
+          <span class="self-start px-3 py-1 rounded-full bg-brand-dark-blue/80 text-light-on-primary font-label text-label-md">SERVICE PRACTICE 02</span>
+        <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-primary text-balance">
+          Custom Software &amp; Application Engineering
+        </h1>
+        <p class="font-body text-body-lg text-light-on-primary max-w-prose text-pretty">
+          We design and build resilient business software, web applications, mobile apps, and API ecosystems tailored to your operational workflows.
+        </p>
+      </div>
+    </section>
+
+    <!-- SOFTWARE CAPABILITIES -->
+    <section class="py-section-sm md:py-section bg-brand-light-blue">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+        <div class="h-full bg-light-surface-container-lowest p-gutter-lg rounded-lg shadow-sm border-t-4 border-brand-royal flex flex-col gap-gutter-sm">
+          <span class="material-symbols-outlined text-headline-md text-brand-royal" aria-hidden="true">deployed_code</span>
+          <h2 class="font-title text-title-lg text-brand-dark-blue">Custom Software Development</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant">Bespoke software engineered around your exact business rules, compliance needs, and internal data models.</p>
+        </div>
+        <div class="h-full bg-light-surface-container-lowest p-gutter-lg rounded-lg shadow-sm border-t-4 border-brand-royal-deep flex flex-col gap-gutter-sm">
+          <span class="material-symbols-outlined text-headline-md text-brand-royal-deep" aria-hidden="true">business_center</span>
+          <h2 class="font-title text-title-lg text-brand-dark-blue">Business Applications</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant">ERP modules, CRM portals, inventory tracking, and internal operations dashboards with role-based access.</p>
+        </div>
+        <div class="h-full bg-light-surface-container-lowest p-gutter-lg rounded-lg shadow-sm border-t-4 border-brand-royal flex flex-col gap-gutter-sm">
+          <span class="material-symbols-outlined text-headline-md text-brand-royal" aria-hidden="true" data-original-icon="webapps">circle</span>
+          <h2 class="font-title text-title-lg text-brand-dark-blue">Web Applications</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant">Interactive SaaS and multi-tenant web applications built with React, FastAPI, Django, and PostgreSQL.</p>
+        </div>
+        <div class="h-full bg-light-surface-container-lowest p-gutter-lg rounded-lg shadow-sm border-t-4 border-brand-royal-deep flex flex-col gap-gutter-sm">
+          <span class="material-symbols-outlined text-headline-md text-brand-royal-deep" aria-hidden="true">phone_iphone</span>
+          <h2 class="font-title text-title-lg text-brand-dark-blue">Mobile Applications</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant">Responsive mobile experiences for iOS and Android with offline-ready sync and push notifications.</p>
+        </div>
+        <div class="h-full bg-light-surface-container-lowest p-gutter-lg rounded-lg shadow-sm border-t-4 border-brand-royal flex flex-col gap-gutter-sm">
+          <span class="material-symbols-outlined text-headline-md text-brand-royal" aria-hidden="true">api</span>
+          <h2 class="font-title text-title-lg text-brand-dark-blue">API Development &amp; Integration</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant">Secure RESTful and webhook integrations connecting payment gateways, CRMs, and third-party services.</p>
+        </div>
+        <div class="h-full bg-light-surface-container-lowest p-gutter-lg rounded-lg shadow-sm border-t-4 border-brand-royal-deep flex flex-col gap-gutter-sm">
+          <span class="material-symbols-outlined text-headline-md text-brand-royal-deep" aria-hidden="true">bug_report</span>
+          <h2 class="font-title text-title-lg text-brand-dark-blue">Software Testing &amp; Maintenance</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant">Automated unit, integration, and regression testing paired with proactive post-release maintenance.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNOLOGY CARDS -->
+    <section class="py-section-sm md:py-section bg-light-surface-container-lowest">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg flex flex-col gap-gutter-lg">
+        <div>
+          <span class="font-label text-label-md text-brand-royal">CORE ENGINEERING STACK</span>
+          <h2 class="font-headline text-headline-md text-brand-dark-blue mt-1">Languages &amp; Frameworks We Build With</h2>
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-gutter-md">
+          <div class="p-gutter-md rounded-lg bg-brand-light-blue border border-brand-royal/25 text-center">
+            <p class="font-title text-title-md text-brand-dark-blue">Python</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant">FastAPI &amp; Django</p>
+          </div>
+          <div class="p-gutter-md rounded-lg bg-brand-light-blue border border-brand-royal/25 text-center">
+            <p class="font-title text-title-md text-brand-dark-blue">Java</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Enterprise Core</p>
+          </div>
+          <div class="p-gutter-md rounded-lg bg-brand-light-blue border border-brand-royal/25 text-center">
+            <p class="font-title text-title-md text-brand-dark-blue">JavaScript</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant">React &amp; Node.js</p>
+          </div>
+          <div class="p-gutter-md rounded-lg bg-brand-light-blue border border-brand-royal/25 text-center">
+            <p class="font-title text-title-md text-brand-dark-blue">C / C++</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Systems &amp; Speed</p>
+          </div>
+          <div class="p-gutter-md rounded-lg bg-brand-light-blue border border-brand-royal/25 text-center">
+            <p class="font-title text-title-md text-brand-dark-blue">PostgreSQL</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Relational Data</p>
+          </div>
+          <div class="p-gutter-md rounded-lg bg-brand-light-blue border border-brand-royal/25 text-center">
+            <p class="font-title text-title-md text-brand-dark-blue">Docker</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Containerization</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- GLOBAL FOOTER -->
+  <footer class="bg-brand-dark-blue text-brand-light-blue pt-section-sm pb-gutter-lg border-t border-light-surface-container-lowest/10">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-light-surface-container-lowest/15">
+        <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+          <span class="font-headline text-title-lg text-light-on-primary">Infibyte Systems Private Limited</span>
+          <p class="font-body text-body-sm text-brand-light-blue/85">Innovating Technology. Empowering Businesses.</p>
+          <p class="font-mono text-mono-md text-light-on-primary">Inc. &amp; PF Date: 27-03-2025</p>
+        </div>
+        <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-light-on-primary">Quick Links</h3>
+          <a href="../01-home/Home.html" class="font-body text-body-sm text-brand-light-blue/85 hover:text-light-on-primary">Home</a>
+          <a href="../02-about/AboutUs.html" class="font-body text-body-sm text-brand-light-blue/85 hover:text-light-on-primary">About Us</a>
+          <a href="../15-company-profile/CompanyProfile.html" class="font-body text-body-sm text-brand-light-blue/85 hover:text-light-on-primary">Company Profile</a>
+        </div>
+        <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-light-on-primary">Services</h3>
+          <a href="../03-services/OurServices.html" class="font-body text-body-sm text-brand-light-blue/85 hover:text-light-on-primary">All Services</a>
+          <a href="../04-web-development/WebDevelopment.html" class="font-body text-body-sm text-brand-light-blue/85 hover:text-light-on-primary">Web Development</a>
+          <a href="../05-software-development/SoftwareDevelopment.html" class="font-body text-body-sm text-brand-light-blue/85 hover:text-light-on-primary">Software &amp; App Dev</a>
+          <a href="../06-ai-ml-data-science/AiMlDataScience.html" class="font-body text-body-sm text-brand-light-blue/85 hover:text-light-on-primary">AI, ML &amp; Data Science</a>
+          <a href="../07-cloud-it-solutions/CloudItSolutions.html" class="font-body text-body-sm text-brand-light-blue/85 hover:text-light-on-primary">Cloud &amp; IT Solutions</a>
+        </div>
+        <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-light-on-primary">Contact</h3>
+          <span class="font-body text-body-sm">manjunath@infibyte.com | +91 7338333209</span>
+          <span class="font-body text-body-sm">hr@infibyte.com | +91 7338333905</span>
+        </div>
+      </div>
+      <div class="pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md font-body text-body-sm text-brand-light-blue/80">
+        <p>© 2026 Infibyte Systems Private Limited. All Rights Reserved.</p>
+        <div class="flex items-center gap-gutter-md">
+          <a href="../15-company-profile/CompanyProfile.html#legal" class="hover:text-light-on-primary">Privacy Policy</a>
+          <a href="../15-company-profile/CompanyProfile.html#legal" class="hover:text-light-on-primary">Terms &amp; Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script>
+    const btn = document.getElementById('mobile-menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    if (btn && menu) btn.addEventListener('click', () => menu.classList.toggle('hidden'));
+  </script>
+
+
+</body></html>
